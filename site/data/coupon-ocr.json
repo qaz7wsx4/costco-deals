@@ -1,258 +1,5 @@
 {
-"202611301220_1": {
-"base": 4999,
-"code": "159899",
-"off": 1020,
-"orange": 0,
-"price": 3979,
-"store": true,
-"unit": null
-},
-"202611301220_10": {
-"base": 3099,
-"code": "96381",
-"off": 630,
-"orange": 0,
-"price": 2469,
-"store": true,
-"unit": null
-},
-"202611301220_11": {
-"base": 349,
-"code": "87901",
-"off": 70,
-"orange": 0,
-"price": 279,
-"store": true,
-"unit": null
-},
-"202611301220_12": {
-"base": 339,
-"code": "132205",
-"off": 70,
-"orange": 0,
-"price": 269,
-"store": true,
-"unit": null
-},
-"202611301220_13": {
-"base": 3599,
-"code": "162751",
-"off": 740,
-"orange": 0,
-"price": 2859,
-"store": true,
-"unit": null
-},
-"202611301220_14": {
-"base": 2289,
-"code": "145327",
-"off": 500,
-"orange": 0,
-"price": 1789,
-"store": true,
-"unit": null
-},
-"202611301220_15": {
-"base": 539,
-"code": "218569",
-"off": 120,
-"orange": 0,
-"price": 419,
-"store": true,
-"unit": null
-},
-"202611301220_16": {
-"base": 399,
-"code": "238003",
-"off": 80,
-"orange": 0,
-"price": 319,
-"store": true,
-"unit": null
-},
-"202611301220_17": {
-"base": 749,
-"code": "1580004",
-"off": 170,
-"orange": 0,
-"price": 579,
-"store": true,
-"unit": null
-},
-"202611301220_18": {
-"base": 649,
-"code": "153200",
-"off": 150,
-"orange": 0,
-"price": 499,
-"store": true,
-"unit": null
-},
-"202611301220_19": {
-"base": 549,
-"code": "229227",
-"off": 110,
-"orange": 0,
-"price": 439,
-"store": true,
-"unit": null
-},
-"202611301220_2": {
-"base": 1179,
-"code": null,
-"off": 250,
-"orange": 0,
-"price": 929,
-"store": true,
-"unit": null
-},
-"202611301220_20": {
-"base": 299,
-"code": "78623",
-"off": 60,
-"orange": 0,
-"price": 239,
-"store": true,
-"unit": null
-},
-"202611301220_21": {
-"base": 749,
-"code": "101940",
-"off": 150,
-"orange": 0,
-"price": 599,
-"store": true,
-"unit": null
-},
-"202611301220_22": {
-"base": 299,
-"code": "163941",
-"off": 60,
-"orange": 0,
-"price": 239,
-"store": true,
-"unit": null
-},
-"202611301220_23": {
-"base": 499,
-"code": "130383",
-"off": 100,
-"orange": 0,
-"price": 399,
-"store": true,
-"unit": null
-},
-"202611301220_24": {
-"base": 659,
-"code": "179574",
-"off": 140,
-"orange": 0,
-"price": 519,
-"store": true,
-"unit": null
-},
-"202611301220_25": {
-"base": 559,
-"code": "64996",
-"off": 114,
-"orange": 0,
-"price": 445,
-"store": true,
-"unit": null
-},
-"202611301220_26": {
-"base": 245,
-"code": "118583",
-"off": 50,
-"orange": 0,
-"price": 195,
-"store": true,
-"unit": null
-},
-"202611301220_27": {
-"base": 269,
-"code": "162502",
-"off": 54,
-"orange": 0,
-"price": 215,
-"store": true,
-"unit": null
-},
-"202611301220_28": {
-"base": 359,
-"code": "157719",
-"off": 74,
-"orange": 0,
-"price": 285,
-"store": true,
-"unit": null
-},
-"202611301220_29": {
-"base": 669,
-"code": "91855",
-"off": 134,
-"orange": 0,
-"price": 535,
-"store": true,
-"unit": null
-},
-"202611301220_3": {
-"base": 755,
-"code": "406082",
-"off": 176,
-"orange": 0,
-"price": 579,
-"store": true,
-"unit": null
-},
-"202611301220_30": {
-"base": 1049,
-"code": "994805",
-"off": 210,
-"orange": 0,
-"price": 839,
-"store": true,
-"unit": null
-},
-"202611301220_31": {
-"base": 249,
-"code": "165666",
-"off": 51,
-"orange": 0,
-"price": 198,
-"store": true,
-"unit": null
-},
-"202611301220_32": {
-"base": 999,
-"code": "976575",
-"off": 200,
-"orange": 0,
-"price": 799,
-"store": true,
-"unit": null
-},
-"202611301220_33": {
-"base": 999,
-"code": "976577",
-"off": 200,
-"orange": 0,
-"price": 799,
-"store": true,
-"unit": null
-},
-"202611301220_34": {
-"base": 1809,
-"code": "242036",
-"corrected": true,
-"off": 315,
-"orange": 0,
-"price": 1494,
-"store": true,
-"unit": null
-},
-"202611301220_35": {
+"2026122120270117_1": {
 "code": null,
 "orange": 0,
 "store": true,
@@ -263,91 +10,676 @@
 "raw": "700",
 "unit": null,
 "v": 700,
-"y": 0.03999999946153843
+"y": 0.34800000009090915
+},
+{
+"dollar": true,
+"neg": false,
+"raw": "1600",
+"unit": null,
+"v": 1600,
+"y": 0.504000000725
+},
+{
+"dollar": true,
+"neg": false,
+"raw": "2000",
+"unit": null,
+"v": 2000,
+"y": 0.6719999993333333
+},
+{
+"dollar": true,
+"neg": false,
+"raw": "700",
+"unit": null,
+"v": 700,
+"y": 0.34400000007272724
 }
 ]
 },
-"202611301220_36": {
-"code": "151524",
-"orange": 0.39,
-"store": false
-},
-"202611301220_37": {
-"code": "187901",
-"orange": 0.39,
-"store": false
-},
-"202611301220_38": {
-"code": "123200",
-"orange": 0.39,
-"store": false
-},
-"202611301220_39": {
-"code": "125579",
-"orange": 0.39,
-"store": false
-},
-"202611301220_4": {
-"base": 1439,
-"code": "135548",
-"off": 310,
+"2026122120270117_10": {
+"base": 2239,
+"code": "136446",
+"off": 500,
 "orange": 0,
-"price": 1129,
+"price": 1739,
 "store": true,
 "unit": null
 },
-"202611301220_40": {
-"code": "99894",
-"orange": 0.39,
-"store": false
-},
-"202611301220_40-1": {
-"code": "926599",
-"orange": 0.39,
-"store": false
-},
-"202611301220_5": {
-"base": 2249,
-"code": "135871",
-"off": 470,
+"2026122120270117_11": {
+"base": 6899,
+"code": "153312",
+"off": 1400,
 "orange": 0,
-"price": 1779,
+"price": 5499,
 "store": true,
 "unit": null
 },
-"202611301220_6": {
-"base": 3999,
-"code": "162416",
-"off": 860,
+"2026122120270117_12": {
+"base": 1239,
+"code": "176230",
+"off": 250,
 "orange": 0,
-"price": 3139,
+"price": 989,
 "store": true,
 "unit": null
 },
-"202611301220_7": {
-"base": 2599,
-"code": "1770258",
-"off": 600,
+"2026122120270117_13": {
+"base": 439,
+"code": "121855",
+"off": 100,
 "orange": 0,
-"price": 1999,
+"price": 339,
 "store": true,
 "unit": null
 },
-"202611301220_8": {
-"base": 369,
-"code": "1570816",
+"2026122120270117_14": {
+"base": 439,
+"code": "121856",
+"off": 100,
+"orange": 0,
+"price": 339,
+"store": true,
+"unit": null
+},
+"2026122120270117_15": {
+"base": 485,
+"code": "1796171",
+"off": 116,
+"orange": 0,
+"price": 369,
+"store": true,
+"unit": null
+},
+"2026122120270117_16": {
+"base": 2999,
+"code": "150267",
+"off": 620,
+"orange": 0,
+"price": 2379,
+"store": true,
+"unit": null
+},
+"2026122120270117_17": {
+"base": 1349,
+"code": null,
+"off": 350,
+"orange": 0,
+"price": 999,
+"store": true,
+"unit": null
+},
+"2026122120270117_18": {
+"base": 1349,
+"code": null,
+"off": 270,
+"orange": 0,
+"price": 1079,
+"store": true,
+"unit": null
+},
+"2026122120270117_19": {
+"base": 429,
+"code": "137177",
+"off": 100,
+"orange": 0,
+"price": 329,
+"store": true,
+"unit": null
+},
+"2026122120270117_2": {
+"base": 24989,
+"code": "153537",
+"off": 5000,
+"orange": 0,
+"price": 19989,
+"store": true,
+"unit": null
+},
+"2026122120270117_20": {
+"base": 769,
+"code": "132775",
+"off": 170,
+"orange": 0,
+"price": 599,
+"store": true,
+"unit": null
+},
+"2026122120270117_21": {
+"base": 1699,
+"code": "1539240",
+"corrected": true,
+"off": 400,
+"orange": 0,
+"price": 1299,
+"store": true,
+"unit": null
+},
+"2026122120270117_22": {
+"base": 1099,
+"code": "1303463",
+"off": 240,
+"orange": 0,
+"price": 859,
+"store": true,
+"unit": null
+},
+"2026122120270117_23": {
+"base": 419,
+"code": "213346",
+"off": 90,
+"orange": 0,
+"price": 329,
+"store": true,
+"unit": null
+},
+"2026122120270117_24": {
+"base": 519,
+"code": "283928",
+"off": 120,
+"orange": 0,
+"price": 399,
+"store": true,
+"unit": null
+},
+"2026122120270117_25": {
+"base": 319,
+"code": "488431",
+"off": 64,
+"orange": 0,
+"price": 255,
+"store": true,
+"unit": null
+},
+"2026122120270117_26": {
+"base": 689,
+"code": "259339",
+"off": 140,
+"orange": 0,
+"price": 549,
+"store": true,
+"unit": null
+},
+"2026122120270117_27": {
+"base": 789,
+"code": "224757",
+"off": 160,
+"orange": 0,
+"price": 629,
+"store": true,
+"unit": null
+},
+"2026122120270117_28": {
+"base": 399,
+"code": "213492",
 "off": 80,
+"orange": 0,
+"price": 319,
+"store": true,
+"unit": null
+},
+"2026122120270117_29": {
+"base": 539,
+"code": "189590",
+"off": 110,
+"orange": 0,
+"price": 429,
+"store": true,
+"unit": null
+},
+"2026122120270117_3": {
+"base": 11799,
+"code": "162420",
+"off": 2400,
+"orange": 0,
+"price": 9399,
+"store": true,
+"unit": null
+},
+"2026122120270117_30": {
+"base": 539,
+"code": "14384",
+"off": 110,
+"orange": 0,
+"price": 429,
+"store": true,
+"unit": null
+},
+"2026122120270117_31": {
+"base": 299,
+"code": "86456",
+"off": 60,
+"orange": 0,
+"price": 239,
+"store": true,
+"unit": null
+},
+"2026122120270117_32": {
+"base": 399,
+"code": "98701",
+"off": 80,
+"orange": 0,
+"price": 319,
+"store": true,
+"unit": null
+},
+"2026122120270117_33": {
+"base": 749,
+"code": "109399",
+"off": 150,
+"orange": 0,
+"price": 599,
+"store": true,
+"unit": null
+},
+"2026122120270117_34": {
+"base": 559,
+"code": "85984",
+"off": 120,
+"orange": 0,
+"price": 439,
+"store": true,
+"unit": null
+},
+"2026122120270117_35": {
+"base": 669,
+"code": "92472",
+"off": 140,
+"orange": 0,
+"price": 529,
+"store": true,
+"unit": null
+},
+"2026122120270117_36": {
+"base": 439,
+"code": "223023",
+"off": 94,
+"orange": 0,
+"price": 345,
+"store": true,
+"unit": null
+},
+"2026122120270117_37": {
+"base": 329,
+"code": "144760",
+"off": 70,
+"orange": 0,
+"price": 259,
+"store": true,
+"unit": null
+},
+"2026122120270117_38": {
+"base": 309,
+"code": "117409",
+"off": 64,
+"orange": 0,
+"price": 245,
+"store": true,
+"unit": null
+},
+"2026122120270117_39": {
+"base": 259,
+"code": "215324",
+"off": 54,
+"orange": 0,
+"price": 205,
+"store": true,
+"unit": null
+},
+"2026122120270117_4": {
+"base": 42699,
+"code": "161802",
+"off": 8540,
+"orange": 0,
+"price": 34159,
+"store": true,
+"unit": null
+},
+"2026122120270117_40": {
+"base": 389,
+"code": "97494",
+"off": 90,
+"orange": 0,
+"price": 299,
+"store": true,
+"unit": null
+},
+"2026122120270117_41": {
+"base": 439,
+"code": "133053",
+"off": 90,
+"orange": 0,
+"price": 349,
+"store": true,
+"unit": null
+},
+"2026122120270117_42": {
+"base": 359,
+"code": "160701",
+"off": 70,
 "orange": 0,
 "price": 289,
 "store": true,
 "unit": null
 },
-"202611301220_9": {
-"base": 10999,
-"code": "162794",
-"off": 2300,
+"2026122120270117_43": {
+"base": 649,
+"code": "141024",
+"off": 130,
 "orange": 0,
-"price": 8699,
+"price": 519,
+"store": true,
+"unit": null
+},
+"2026122120270117_44": {
+"base": 639,
+"code": "289755",
+"off": 130,
+"orange": 0,
+"price": 509,
+"store": true,
+"unit": null
+},
+"2026122120270117_45": {
+"base": 639,
+"code": "298720",
+"off": 130,
+"orange": 0,
+"price": 509,
+"store": true,
+"unit": null
+},
+"2026122120270117_46": {
+"base": 539,
+"code": "125506",
+"off": 110,
+"orange": 0,
+"price": 429,
+"store": true,
+"unit": null
+},
+"2026122120270117_47": {
+"base": 259,
+"code": "177996",
+"off": 60,
+"orange": 0,
+"price": 199,
+"store": true,
+"unit": null
+},
+"2026122120270117_48": {
+"base": 389,
+"code": "64012",
+"off": 80,
+"orange": 0,
+"price": 309,
+"store": true,
+"unit": null
+},
+"2026122120270117_49": {
+"base": 399,
+"code": "145735",
+"off": 80,
+"orange": 0,
+"price": 319,
+"store": true,
+"unit": null
+},
+"2026122120270117_5": {
+"base": 1399,
+"code": "158215",
+"off": 300,
+"orange": 0,
+"price": 1099,
+"store": true,
+"unit": null
+},
+"2026122120270117_50": {
+"base": 299,
+"code": "138070",
+"off": 60,
+"orange": 0,
+"price": 239,
+"store": true,
+"unit": null
+},
+"2026122120270117_51": {
+"base": 499,
+"code": "605187",
+"off": 100,
+"orange": 0,
+"price": 399,
+"store": true,
+"unit": "公斤"
+},
+"2026122120270117_52": {
+"base": 599,
+"code": "149913",
+"off": 120,
+"orange": 0,
+"price": 479,
+"store": true,
+"unit": null
+},
+"2026122120270117_53": {
+"code": "103694",
+"orange": 0,
+"store": true,
+"toks": [
+{
+"dollar": true,
+"neg": false,
+"raw": "80",
+"unit": null,
+"v": 80,
+"y": 0.051999999379999995
+}
+]
+},
+"2026122120270117_54": {
+"base": 215,
+"code": "110478",
+"off": 45,
+"orange": 0,
+"price": 170,
+"store": true,
+"unit": "公斤"
+},
+"2026122120270117_55": {
+"base": 499,
+"code": "127226",
+"off": 100,
+"orange": 0,
+"price": 399,
+"store": true,
+"unit": null
+},
+"2026122120270117_56": {
+"base": 3799,
+"code": "126946",
+"off": 800,
+"orange": 0,
+"price": 2999,
+"store": true,
+"unit": null
+},
+"2026122120270117_57": {
+"base": 1385,
+"code": "363985",
+"off": 280,
+"orange": 0,
+"price": 1105,
+"store": true,
+"unit": null
+},
+"2026122120270117_58": {
+"base": 845,
+"code": "145931",
+"off": 170,
+"orange": 0,
+"price": 675,
+"store": true,
+"unit": null
+},
+"2026122120270117_59": {
+"base": 1299,
+"code": "145212",
+"off": 260,
+"orange": 0,
+"price": 1039,
+"store": true,
+"unit": null
+},
+"2026122120270117_6": {
+"base": 1399,
+"code": "158216",
+"off": 300,
+"orange": 0,
+"price": 1099,
+"store": true,
+"unit": null
+},
+"2026122120270117_60": {
+"base": 2269,
+"code": "56686",
+"off": 470,
+"orange": 0,
+"price": 1799,
+"store": true,
+"unit": null
+},
+"2026122120270117_61": {
+"base": 949,
+"code": "86999",
+"off": 200,
+"orange": 0,
+"price": 749,
+"store": true,
+"unit": null
+},
+"2026122120270117_62": {
+"base": 959,
+"code": "147910",
+"off": 200,
+"orange": 0,
+"price": 759,
+"store": true,
+"unit": null
+},
+"2026122120270117_63": {
+"code": null,
+"orange": 0,
+"store": true,
+"toks": [
+{
+"dollar": true,
+"neg": false,
+"raw": "650",
+"unit": null,
+"v": 650,
+"y": 0.05199999922499998
+}
+]
+},
+"2026122120270117_64": {
+"code": null,
+"orange": 0,
+"store": true,
+"toks": [
+{
+"dollar": true,
+"neg": false,
+"raw": "660",
+"unit": null,
+"v": 660,
+"y": 0.056000000688888885
+}
+]
+},
+"2026122120270117_65": {
+"base": 6149,
+"code": "93345",
+"off": 1344,
+"orange": 0,
+"price": 4805,
+"store": true,
+"unit": null
+},
+"2026122120270117_66": {
+"code": "132083",
+"orange": 0.31,
+"store": false
+},
+"2026122120270117_67": {
+"code": null,
+"orange": 0.31,
+"store": false
+},
+"2026122120270117_68": {
+"code": "312200",
+"orange": 0.31,
+"store": false
+},
+"2026122120270117_69": {
+"code": "1128769",
+"orange": 0.33,
+"store": false
+},
+"2026122120270117_7": {
+"base": 5359,
+"code": "163031",
+"off": 1090,
+"orange": 0,
+"price": 4269,
+"store": true,
+"unit": null
+},
+"2026122120270117_70": {
+"code": "142037",
+"orange": 0.31,
+"store": false
+},
+"2026122120270117_71": {
+"code": "155871",
+"orange": 0.31,
+"store": false
+},
+"2026122120270117_72": {
+"code": "119744",
+"orange": 0.31,
+"store": false
+},
+"2026122120270117_73": {
+"code": null,
+"orange": 0.31,
+"store": false
+},
+"2026122120270117_74": {
+"code": "1659227",
+"orange": 0.31,
+"store": false
+},
+"2026122120270117_75": {
+"code": "141382",
+"orange": 0.31,
+"store": false
+},
+"2026122120270117_8": {
+"base": 16399,
+"code": "146253",
+"off": 3400,
+"orange": 0,
+"price": 12999,
+"store": true,
+"unit": null
+},
+"2026122120270117_9": {
+"base": 12699,
+"code": "154926",
+"off": 3000,
+"orange": 0,
+"price": 9699,
 "store": true,
 "unit": null
 }
